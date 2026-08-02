@@ -9,7 +9,7 @@ import { MonthlyBreakdown } from './components/dashboard/MonthlyBreakdown';
 import { GapDaysAnalyzer } from './components/dashboard/GapDaysAnalyzer';
 import { DropzoneModal } from './components/uploader/DropzoneModal';
 import { CustomDateRangeModal } from './components/dashboard/CustomDateRangeModal';
-import { Upload, Sparkles, ShieldCheck } from 'lucide-react';
+import { Upload, Sparkles, ShieldCheck, HeartHandshake } from 'lucide-react';
 import { filterStatsByTimeframe } from './utils/filterStats';
 import { exportHomeSnapshot, exportFullPDF, type ImageExportFormat } from './utils/exportDashboard';
 
@@ -108,9 +108,9 @@ function App() {
 
   return (
     <SmoothScroll>
-      <div className="min-h-screen bg-[#1E4941] text-[#FBCBBC] selection:bg-[#FBCBBC] selection:text-[#1E4941] pb-24">
+      <div className="min-h-screen bg-[#1E4941] text-[#FBCBBC] selection:bg-[#FBCBBC] selection:text-[#1E4941] pb-16">
         <FrameOverlay 
-          title={filteredStats ? filteredStats.title : "CHAT ANALYTICS"} 
+          title={filteredStats ? filteredStats.title : "CADENCE ANALYTICS"} 
           onOpenUpload={() => setIsModalOpen(true)} 
         />
 
@@ -167,23 +167,23 @@ function App() {
 
             {/* Call to Action / Upload New Export */}
             <section className="px-6 lg:px-24 py-20 text-center flex flex-col items-center border-b border-[#2F6D61] bg-[#14332D]/40">
-              <Sparkles className="w-8 h-8 text-[#FBCBBC] mb-4 opacity-80" />
-              <h2 className="font-lynda text-4xl md:text-5xl uppercase tracking-wide m-0 max-w-xl">
-                Analyze Another WhatsApp Export?
+              <Sparkles className="w-8 h-8 text-[#FBCBBC] mb-4 opacity-85 animate-pulse" />
+              <h2 className="font-lynda text-4xl md:text-5xl uppercase tracking-wide m-0 max-w-xl text-[#FBCBBC]">
+                Analyze Another Conversation?
               </h2>
-              <p className="mt-3 font-archivo text-sm opacity-75 max-w-md font-light">
-                Drop any custom WhatsApp chat `.zip` or `.txt` directly into this browser window to visualize your message dynamics instantly.
+              <p className="mt-3 font-archivo text-sm opacity-80 max-w-md font-light leading-relaxed">
+                Drop any custom conversation chat archive (`.zip` or `.txt`) directly into this browser window to visualize message dynamics instantly.
               </p>
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="mt-6 px-8 py-3.5 bg-[#FBCBBC] text-[#1E4941] font-archivo font-bold text-xs uppercase tracking-[0.2em] rounded-[2px] hover:bg-white hover:shadow-[0_0_20px_rgba(251,203,188,0.5)] transition-all duration-300 flex items-center gap-2 cursor-pointer"
+                className="mt-6 px-8 py-3.5 bg-[#FBCBBC] text-[#1E4941] font-archivo font-bold text-xs uppercase tracking-[0.2em] rounded-[2px] hover:bg-white hover:shadow-[0_0_20px_rgba(251,203,188,0.5)] transition-all duration-300 flex items-center gap-2 cursor-pointer shadow-lg"
               >
                 <Upload className="w-4 h-4" />
-                <span>Load Chat File (.zip / .txt)</span>
+                <span>Load Conversation Export (.zip / .txt)</span>
               </button>
-              <div className="mt-4 flex items-center gap-1 text-[11px] font-archivo opacity-50 uppercase tracking-wider">
-                <ShieldCheck className="w-3.5 h-3.5" />
-                <span>100% Client-Side Memory Processing · Zero Data Transmission</span>
+              <div className="mt-5 flex items-center gap-1.5 text-[11px] font-archivo opacity-60 uppercase tracking-wider bg-[#14332D] px-4 py-2 border border-[#2F6D61] rounded-[2px]">
+                <ShieldCheck className="w-3.5 h-3.5 text-[#FBCBBC]" />
+                <span>100% Client-Side Local Memory Processing · Zero Server Transmission</span>
               </div>
             </section>
           </main>
@@ -191,7 +191,7 @@ function App() {
           <div className="h-screen w-full flex flex-col items-center justify-center p-6 text-center max-w-lg mx-auto">
             <h2 className="font-lynda text-4xl uppercase mb-3 text-[#FBCBBC]">No Chat Loaded</h2>
             <p className="font-archivo text-sm opacity-80 mb-6 font-light">
-              Please drop your WhatsApp `.zip` or `.txt` chat export to launch your personalized luxury analytics dashboard.
+              Please drop your conversation archive (`.zip` or `.txt`) to launch your personalized luxury telemetry dashboard.
             </p>
             <button
               onClick={() => setIsModalOpen(true)}
@@ -224,6 +224,20 @@ function App() {
             currentEnd={timeframeFilter.type === 'CUSTOM' ? timeframeFilter.endDate : stats.dateRange.end}
           />
         )}
+
+        {/* Global Legal & Privacy Footer Notice */}
+        <footer className="max-w-7xl mx-auto px-6 lg:px-24 pt-10 text-center text-[11px] font-archivo opacity-50 uppercase tracking-wider flex flex-col items-center gap-2">
+          <div className="flex items-center gap-1 text-[#FBCBBC]">
+            <span>Designed with Cadence & Grove Lust Telemetry Aesthetics</span>
+            <span className="mx-1">·</span>
+            <HeartHandshake className="w-3.5 h-3.5" />
+            <span className="mx-1">·</span>
+            <span>Est. 2026</span>
+          </div>
+          <p className="text-[10px] opacity-75 max-w-2xl font-light normal-case">
+            Cadence is an independent, static open-source client-side analytics visualizer. This project operates entirely within local browser memory without transmitting data over the internet, and is not affiliated, associated, authorized, endorsed by, or directly linked with Meta Platforms, WhatsApp Inc., or any commercial messaging services.
+          </p>
+        </footer>
       </div>
     </SmoothScroll>
   );
