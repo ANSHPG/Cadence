@@ -1,0 +1,3670 @@
+{
+  "title": "Saloni & Anshuman",
+  "totalMessages": 9753,
+  "activeDaysCount": 299,
+  "gapDaysCount": 62,
+  "maxCommunicationStreak": 70,
+  "longestGapDays": 11,
+  "participants": [
+    {
+      "name": "Saloni Jiii",
+      "messageCount": 5293,
+      "percentage": 54.3,
+      "color": "#FBCBBC"
+    },
+    {
+      "name": "Anshuman Pattnaik",
+      "messageCount": 4460,
+      "percentage": 45.7,
+      "color": "#77A398"
+    }
+  ],
+  "dailyVolume": [
+    {
+      "date": "2025-08-07",
+      "displayDate": "Aug 7, '25",
+      "count": 2,
+      "senders": {
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-08",
+      "displayDate": "Aug 8, '25",
+      "count": 16,
+      "senders": {
+        "Anshuman Pattnaik": 5,
+        "Saloni Jiii": 11
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-09",
+      "displayDate": "Aug 9, '25",
+      "count": 1,
+      "senders": {
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-10",
+      "displayDate": "Aug 10, '25",
+      "count": 28,
+      "senders": {
+        "Saloni Jiii": 20,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-11",
+      "displayDate": "Aug 11, '25",
+      "count": 22,
+      "senders": {
+        "Anshuman Pattnaik": 11,
+        "Saloni Jiii": 11
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-12",
+      "displayDate": "Aug 12, '25",
+      "count": 93,
+      "senders": {
+        "Anshuman Pattnaik": 39,
+        "Saloni Jiii": 54
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-13",
+      "displayDate": "Aug 13, '25",
+      "count": 1,
+      "senders": {
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-14",
+      "displayDate": "Aug 14, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-15",
+      "displayDate": "Aug 15, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-16",
+      "displayDate": "Aug 16, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-17",
+      "displayDate": "Aug 17, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-18",
+      "displayDate": "Aug 18, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-19",
+      "displayDate": "Aug 19, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-20",
+      "displayDate": "Aug 20, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-21",
+      "displayDate": "Aug 21, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-22",
+      "displayDate": "Aug 22, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-23",
+      "displayDate": "Aug 23, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-24",
+      "displayDate": "Aug 24, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-08-25",
+      "displayDate": "Aug 25, '25",
+      "count": 4,
+      "senders": {
+        "Saloni Jiii": 3,
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-26",
+      "displayDate": "Aug 26, '25",
+      "count": 10,
+      "senders": {
+        "Anshuman Pattnaik": 4,
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-27",
+      "displayDate": "Aug 27, '25",
+      "count": 28,
+      "senders": {
+        "Saloni Jiii": 16,
+        "Anshuman Pattnaik": 12
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-28",
+      "displayDate": "Aug 28, '25",
+      "count": 63,
+      "senders": {
+        "Saloni Jiii": 37,
+        "Anshuman Pattnaik": 26
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-29",
+      "displayDate": "Aug 29, '25",
+      "count": 6,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-30",
+      "displayDate": "Aug 30, '25",
+      "count": 4,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-08-31",
+      "displayDate": "Aug 31, '25",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 4,
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-01",
+      "displayDate": "Sep 1, '25",
+      "count": 29,
+      "senders": {
+        "Anshuman Pattnaik": 13,
+        "Saloni Jiii": 16
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-02",
+      "displayDate": "Sep 2, '25",
+      "count": 3,
+      "senders": {
+        "Saloni Jiii": 2,
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-03",
+      "displayDate": "Sep 3, '25",
+      "count": 85,
+      "senders": {
+        "Saloni Jiii": 49,
+        "Anshuman Pattnaik": 36
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-04",
+      "displayDate": "Sep 4, '25",
+      "count": 34,
+      "senders": {
+        "Saloni Jiii": 22,
+        "Anshuman Pattnaik": 12
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-05",
+      "displayDate": "Sep 5, '25",
+      "count": 6,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-06",
+      "displayDate": "Sep 6, '25",
+      "count": 50,
+      "senders": {
+        "Anshuman Pattnaik": 21,
+        "Saloni Jiii": 29
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-07",
+      "displayDate": "Sep 7, '25",
+      "count": 57,
+      "senders": {
+        "Anshuman Pattnaik": 24,
+        "Saloni Jiii": 33
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-08",
+      "displayDate": "Sep 8, '25",
+      "count": 53,
+      "senders": {
+        "Anshuman Pattnaik": 24,
+        "Saloni Jiii": 29
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-09",
+      "displayDate": "Sep 9, '25",
+      "count": 26,
+      "senders": {
+        "Saloni Jiii": 18,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-10",
+      "displayDate": "Sep 10, '25",
+      "count": 4,
+      "senders": {
+        "Anshuman Pattnaik": 1,
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-11",
+      "displayDate": "Sep 11, '25",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 2,
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-12",
+      "displayDate": "Sep 12, '25",
+      "count": 18,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-13",
+      "displayDate": "Sep 13, '25",
+      "count": 63,
+      "senders": {
+        "Saloni Jiii": 36,
+        "Anshuman Pattnaik": 27
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-14",
+      "displayDate": "Sep 14, '25",
+      "count": 11,
+      "senders": {
+        "Saloni Jiii": 6,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-15",
+      "displayDate": "Sep 15, '25",
+      "count": 59,
+      "senders": {
+        "Saloni Jiii": 34,
+        "Anshuman Pattnaik": 25
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-16",
+      "displayDate": "Sep 16, '25",
+      "count": 30,
+      "senders": {
+        "Saloni Jiii": 19,
+        "Anshuman Pattnaik": 11
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-17",
+      "displayDate": "Sep 17, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-18",
+      "displayDate": "Sep 18, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-19",
+      "displayDate": "Sep 19, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-20",
+      "displayDate": "Sep 20, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-21",
+      "displayDate": "Sep 21, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-22",
+      "displayDate": "Sep 22, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-23",
+      "displayDate": "Sep 23, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-24",
+      "displayDate": "Sep 24, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-25",
+      "displayDate": "Sep 25, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-26",
+      "displayDate": "Sep 26, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-27",
+      "displayDate": "Sep 27, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-09-28",
+      "displayDate": "Sep 28, '25",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 2,
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-29",
+      "displayDate": "Sep 29, '25",
+      "count": 23,
+      "senders": {
+        "Saloni Jiii": 15,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-09-30",
+      "displayDate": "Sep 30, '25",
+      "count": 21,
+      "senders": {
+        "Saloni Jiii": 12,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-01",
+      "displayDate": "Oct 1, '25",
+      "count": 15,
+      "senders": {
+        "Saloni Jiii": 8,
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-02",
+      "displayDate": "Oct 2, '25",
+      "count": 15,
+      "senders": {
+        "Saloni Jiii": 11,
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-03",
+      "displayDate": "Oct 3, '25",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 5,
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-04",
+      "displayDate": "Oct 4, '25",
+      "count": 32,
+      "senders": {
+        "Saloni Jiii": 22,
+        "Anshuman Pattnaik": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-05",
+      "displayDate": "Oct 5, '25",
+      "count": 13,
+      "senders": {
+        "Anshuman Pattnaik": 6,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-06",
+      "displayDate": "Oct 6, '25",
+      "count": 12,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-07",
+      "displayDate": "Oct 7, '25",
+      "count": 29,
+      "senders": {
+        "Anshuman Pattnaik": 12,
+        "Saloni Jiii": 17
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-08",
+      "displayDate": "Oct 8, '25",
+      "count": 19,
+      "senders": {
+        "Saloni Jiii": 13,
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-09",
+      "displayDate": "Oct 9, '25",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-10",
+      "displayDate": "Oct 10, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-10-11",
+      "displayDate": "Oct 11, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-10-12",
+      "displayDate": "Oct 12, '25",
+      "count": 1,
+      "senders": {
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-13",
+      "displayDate": "Oct 13, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-10-14",
+      "displayDate": "Oct 14, '25",
+      "count": 25,
+      "senders": {
+        "Saloni Jiii": 16,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-15",
+      "displayDate": "Oct 15, '25",
+      "count": 12,
+      "senders": {
+        "Anshuman Pattnaik": 3,
+        "Saloni Jiii": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-16",
+      "displayDate": "Oct 16, '25",
+      "count": 15,
+      "senders": {
+        "Anshuman Pattnaik": 7,
+        "Saloni Jiii": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-17",
+      "displayDate": "Oct 17, '25",
+      "count": 22,
+      "senders": {
+        "Anshuman Pattnaik": 11,
+        "Saloni Jiii": 11
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-18",
+      "displayDate": "Oct 18, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-10-19",
+      "displayDate": "Oct 19, '25",
+      "count": 10,
+      "senders": {
+        "Saloni Jiii": 3,
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-20",
+      "displayDate": "Oct 20, '25",
+      "count": 20,
+      "senders": {
+        "Saloni Jiii": 15,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-21",
+      "displayDate": "Oct 21, '25",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-22",
+      "displayDate": "Oct 22, '25",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-23",
+      "displayDate": "Oct 23, '25",
+      "count": 13,
+      "senders": {
+        "Anshuman Pattnaik": 4,
+        "Saloni Jiii": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-24",
+      "displayDate": "Oct 24, '25",
+      "count": 27,
+      "senders": {
+        "Anshuman Pattnaik": 13,
+        "Saloni Jiii": 14
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-25",
+      "displayDate": "Oct 25, '25",
+      "count": 17,
+      "senders": {
+        "Anshuman Pattnaik": 12,
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-26",
+      "displayDate": "Oct 26, '25",
+      "count": 33,
+      "senders": {
+        "Saloni Jiii": 18,
+        "Anshuman Pattnaik": 15
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-27",
+      "displayDate": "Oct 27, '25",
+      "count": 23,
+      "senders": {
+        "Saloni Jiii": 17,
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-28",
+      "displayDate": "Oct 28, '25",
+      "count": 15,
+      "senders": {
+        "Anshuman Pattnaik": 8,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-29",
+      "displayDate": "Oct 29, '25",
+      "count": 14,
+      "senders": {
+        "Anshuman Pattnaik": 9,
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-30",
+      "displayDate": "Oct 30, '25",
+      "count": 19,
+      "senders": {
+        "Saloni Jiii": 14,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-10-31",
+      "displayDate": "Oct 31, '25",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-01",
+      "displayDate": "Nov 1, '25",
+      "count": 30,
+      "senders": {
+        "Saloni Jiii": 21,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-02",
+      "displayDate": "Nov 2, '25",
+      "count": 16,
+      "senders": {
+        "Anshuman Pattnaik": 6,
+        "Saloni Jiii": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-03",
+      "displayDate": "Nov 3, '25",
+      "count": 9,
+      "senders": {
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-04",
+      "displayDate": "Nov 4, '25",
+      "count": 9,
+      "senders": {
+        "Saloni Jiii": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-05",
+      "displayDate": "Nov 5, '25",
+      "count": 24,
+      "senders": {
+        "Anshuman Pattnaik": 11,
+        "Saloni Jiii": 13
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-06",
+      "displayDate": "Nov 6, '25",
+      "count": 4,
+      "senders": {
+        "Anshuman Pattnaik": 1,
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-07",
+      "displayDate": "Nov 7, '25",
+      "count": 6,
+      "senders": {
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-08",
+      "displayDate": "Nov 8, '25",
+      "count": 24,
+      "senders": {
+        "Saloni Jiii": 13,
+        "Anshuman Pattnaik": 11
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-09",
+      "displayDate": "Nov 9, '25",
+      "count": 4,
+      "senders": {
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-10",
+      "displayDate": "Nov 10, '25",
+      "count": 9,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-11",
+      "displayDate": "Nov 11, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-11-12",
+      "displayDate": "Nov 12, '25",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-13",
+      "displayDate": "Nov 13, '25",
+      "count": 17,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-14",
+      "displayDate": "Nov 14, '25",
+      "count": 16,
+      "senders": {
+        "Saloni Jiii": 9,
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-15",
+      "displayDate": "Nov 15, '25",
+      "count": 20,
+      "senders": {
+        "Saloni Jiii": 17,
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-16",
+      "displayDate": "Nov 16, '25",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-17",
+      "displayDate": "Nov 17, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-11-18",
+      "displayDate": "Nov 18, '25",
+      "count": 18,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-19",
+      "displayDate": "Nov 19, '25",
+      "count": 10,
+      "senders": {
+        "Saloni Jiii": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-20",
+      "displayDate": "Nov 20, '25",
+      "count": 13,
+      "senders": {
+        "Anshuman Pattnaik": 7,
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-21",
+      "displayDate": "Nov 21, '25",
+      "count": 14,
+      "senders": {
+        "Anshuman Pattnaik": 5,
+        "Saloni Jiii": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-22",
+      "displayDate": "Nov 22, '25",
+      "count": 18,
+      "senders": {
+        "Anshuman Pattnaik": 12,
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-23",
+      "displayDate": "Nov 23, '25",
+      "count": 12,
+      "senders": {
+        "Saloni Jiii": 6,
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-24",
+      "displayDate": "Nov 24, '25",
+      "count": 16,
+      "senders": {
+        "Saloni Jiii": 11,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-25",
+      "displayDate": "Nov 25, '25",
+      "count": 12,
+      "senders": {
+        "Anshuman Pattnaik": 5,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-26",
+      "displayDate": "Nov 26, '25",
+      "count": 16,
+      "senders": {
+        "Anshuman Pattnaik": 7,
+        "Saloni Jiii": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-27",
+      "displayDate": "Nov 27, '25",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-28",
+      "displayDate": "Nov 28, '25",
+      "count": 8,
+      "senders": {
+        "Saloni Jiii": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-29",
+      "displayDate": "Nov 29, '25",
+      "count": 15,
+      "senders": {
+        "Anshuman Pattnaik": 5,
+        "Saloni Jiii": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-11-30",
+      "displayDate": "Nov 30, '25",
+      "count": 7,
+      "senders": {
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-01",
+      "displayDate": "Dec 1, '25",
+      "count": 12,
+      "senders": {
+        "Saloni Jiii": 12
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-02",
+      "displayDate": "Dec 2, '25",
+      "count": 4,
+      "senders": {
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-03",
+      "displayDate": "Dec 3, '25",
+      "count": 7,
+      "senders": {
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-04",
+      "displayDate": "Dec 4, '25",
+      "count": 6,
+      "senders": {
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-05",
+      "displayDate": "Dec 5, '25",
+      "count": 7,
+      "senders": {
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-06",
+      "displayDate": "Dec 6, '25",
+      "count": 3,
+      "senders": {
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-07",
+      "displayDate": "Dec 7, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-12-08",
+      "displayDate": "Dec 8, '25",
+      "count": 26,
+      "senders": {
+        "Saloni Jiii": 18,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-09",
+      "displayDate": "Dec 9, '25",
+      "count": 18,
+      "senders": {
+        "Anshuman Pattnaik": 8,
+        "Saloni Jiii": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-10",
+      "displayDate": "Dec 10, '25",
+      "count": 11,
+      "senders": {
+        "Anshuman Pattnaik": 5,
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-11",
+      "displayDate": "Dec 11, '25",
+      "count": 6,
+      "senders": {
+        "Saloni Jiii": 2,
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-12",
+      "displayDate": "Dec 12, '25",
+      "count": 4,
+      "senders": {
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-13",
+      "displayDate": "Dec 13, '25",
+      "count": 12,
+      "senders": {
+        "Anshuman Pattnaik": 5,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-14",
+      "displayDate": "Dec 14, '25",
+      "count": 6,
+      "senders": {
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-15",
+      "displayDate": "Dec 15, '25",
+      "count": 8,
+      "senders": {
+        "Saloni Jiii": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-16",
+      "displayDate": "Dec 16, '25",
+      "count": 17,
+      "senders": {
+        "Anshuman Pattnaik": 9,
+        "Saloni Jiii": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-17",
+      "displayDate": "Dec 17, '25",
+      "count": 65,
+      "senders": {
+        "Saloni Jiii": 41,
+        "Anshuman Pattnaik": 24
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-18",
+      "displayDate": "Dec 18, '25",
+      "count": 25,
+      "senders": {
+        "Saloni Jiii": 16,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-19",
+      "displayDate": "Dec 19, '25",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-20",
+      "displayDate": "Dec 20, '25",
+      "count": 19,
+      "senders": {
+        "Saloni Jiii": 11,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-21",
+      "displayDate": "Dec 21, '25",
+      "count": 9,
+      "senders": {
+        "Saloni Jiii": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-22",
+      "displayDate": "Dec 22, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-12-23",
+      "displayDate": "Dec 23, '25",
+      "count": 7,
+      "senders": {
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-24",
+      "displayDate": "Dec 24, '25",
+      "count": 17,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-25",
+      "displayDate": "Dec 25, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-12-26",
+      "displayDate": "Dec 26, '25",
+      "count": 10,
+      "senders": {
+        "Saloni Jiii": 8,
+        "Anshuman Pattnaik": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-27",
+      "displayDate": "Dec 27, '25",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2025-12-28",
+      "displayDate": "Dec 28, '25",
+      "count": 4,
+      "senders": {
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-29",
+      "displayDate": "Dec 29, '25",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 4,
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-30",
+      "displayDate": "Dec 30, '25",
+      "count": 1,
+      "senders": {
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2025-12-31",
+      "displayDate": "Dec 31, '25",
+      "count": 2,
+      "senders": {
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-01",
+      "displayDate": "Jan 1, '26",
+      "count": 1,
+      "senders": {
+        "Saloni Jiii": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-02",
+      "displayDate": "Jan 2, '26",
+      "count": 1,
+      "senders": {
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-03",
+      "displayDate": "Jan 3, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-04",
+      "displayDate": "Jan 4, '26",
+      "count": 4,
+      "senders": {
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-05",
+      "displayDate": "Jan 5, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-06",
+      "displayDate": "Jan 6, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-07",
+      "displayDate": "Jan 7, '26",
+      "count": 3,
+      "senders": {
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-08",
+      "displayDate": "Jan 8, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-09",
+      "displayDate": "Jan 9, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-10",
+      "displayDate": "Jan 10, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-11",
+      "displayDate": "Jan 11, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-12",
+      "displayDate": "Jan 12, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-13",
+      "displayDate": "Jan 13, '26",
+      "count": 9,
+      "senders": {
+        "Saloni Jiii": 6,
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-14",
+      "displayDate": "Jan 14, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-15",
+      "displayDate": "Jan 15, '26",
+      "count": 2,
+      "senders": {
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-16",
+      "displayDate": "Jan 16, '26",
+      "count": 4,
+      "senders": {
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-17",
+      "displayDate": "Jan 17, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-18",
+      "displayDate": "Jan 18, '26",
+      "count": 13,
+      "senders": {
+        "Saloni Jiii": 13
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-19",
+      "displayDate": "Jan 19, '26",
+      "count": 10,
+      "senders": {
+        "Saloni Jiii": 7,
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-20",
+      "displayDate": "Jan 20, '26",
+      "count": 2,
+      "senders": {
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-21",
+      "displayDate": "Jan 21, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 3,
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-22",
+      "displayDate": "Jan 22, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-01-23",
+      "displayDate": "Jan 23, '26",
+      "count": 25,
+      "senders": {
+        "Anshuman Pattnaik": 14,
+        "Saloni Jiii": 11
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-24",
+      "displayDate": "Jan 24, '26",
+      "count": 7,
+      "senders": {
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-25",
+      "displayDate": "Jan 25, '26",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-26",
+      "displayDate": "Jan 26, '26",
+      "count": 6,
+      "senders": {
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-27",
+      "displayDate": "Jan 27, '26",
+      "count": 1,
+      "senders": {
+        "Saloni Jiii": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-28",
+      "displayDate": "Jan 28, '26",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-29",
+      "displayDate": "Jan 29, '26",
+      "count": 8,
+      "senders": {
+        "Saloni Jiii": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-30",
+      "displayDate": "Jan 30, '26",
+      "count": 10,
+      "senders": {
+        "Anshuman Pattnaik": 6,
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-01-31",
+      "displayDate": "Jan 31, '26",
+      "count": 9,
+      "senders": {
+        "Saloni Jiii": 8,
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-01",
+      "displayDate": "Feb 1, '26",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-02",
+      "displayDate": "Feb 2, '26",
+      "count": 19,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-03",
+      "displayDate": "Feb 3, '26",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 4,
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-04",
+      "displayDate": "Feb 4, '26",
+      "count": 17,
+      "senders": {
+        "Saloni Jiii": 13,
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-05",
+      "displayDate": "Feb 5, '26",
+      "count": 26,
+      "senders": {
+        "Saloni Jiii": 21,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-06",
+      "displayDate": "Feb 6, '26",
+      "count": 53,
+      "senders": {
+        "Anshuman Pattnaik": 20,
+        "Saloni Jiii": 33
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-07",
+      "displayDate": "Feb 7, '26",
+      "count": 19,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-08",
+      "displayDate": "Feb 8, '26",
+      "count": 2,
+      "senders": {
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-09",
+      "displayDate": "Feb 9, '26",
+      "count": 13,
+      "senders": {
+        "Anshuman Pattnaik": 7,
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-10",
+      "displayDate": "Feb 10, '26",
+      "count": 19,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-11",
+      "displayDate": "Feb 11, '26",
+      "count": 34,
+      "senders": {
+        "Saloni Jiii": 25,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-12",
+      "displayDate": "Feb 12, '26",
+      "count": 26,
+      "senders": {
+        "Saloni Jiii": 18,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-13",
+      "displayDate": "Feb 13, '26",
+      "count": 16,
+      "senders": {
+        "Anshuman Pattnaik": 4,
+        "Saloni Jiii": 12
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-14",
+      "displayDate": "Feb 14, '26",
+      "count": 35,
+      "senders": {
+        "Anshuman Pattnaik": 13,
+        "Saloni Jiii": 22
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-15",
+      "displayDate": "Feb 15, '26",
+      "count": 27,
+      "senders": {
+        "Anshuman Pattnaik": 6,
+        "Saloni Jiii": 21
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-16",
+      "displayDate": "Feb 16, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 3,
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-17",
+      "displayDate": "Feb 17, '26",
+      "count": 13,
+      "senders": {
+        "Anshuman Pattnaik": 3,
+        "Saloni Jiii": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-18",
+      "displayDate": "Feb 18, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 1,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-19",
+      "displayDate": "Feb 19, '26",
+      "count": 1,
+      "senders": {
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-20",
+      "displayDate": "Feb 20, '26",
+      "count": 20,
+      "senders": {
+        "Saloni Jiii": 13,
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-21",
+      "displayDate": "Feb 21, '26",
+      "count": 30,
+      "senders": {
+        "Saloni Jiii": 20,
+        "Anshuman Pattnaik": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-22",
+      "displayDate": "Feb 22, '26",
+      "count": 19,
+      "senders": {
+        "Saloni Jiii": 13,
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-23",
+      "displayDate": "Feb 23, '26",
+      "count": 14,
+      "senders": {
+        "Saloni Jiii": 11,
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-24",
+      "displayDate": "Feb 24, '26",
+      "count": 21,
+      "senders": {
+        "Saloni Jiii": 16,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-25",
+      "displayDate": "Feb 25, '26",
+      "count": 3,
+      "senders": {
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-26",
+      "displayDate": "Feb 26, '26",
+      "count": 50,
+      "senders": {
+        "Saloni Jiii": 32,
+        "Anshuman Pattnaik": 18
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-27",
+      "displayDate": "Feb 27, '26",
+      "count": 35,
+      "senders": {
+        "Anshuman Pattnaik": 10,
+        "Saloni Jiii": 25
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-02-28",
+      "displayDate": "Feb 28, '26",
+      "count": 11,
+      "senders": {
+        "Anshuman Pattnaik": 4,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-01",
+      "displayDate": "Mar 1, '26",
+      "count": 3,
+      "senders": {
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-02",
+      "displayDate": "Mar 2, '26",
+      "count": 16,
+      "senders": {
+        "Saloni Jiii": 9,
+        "Anshuman Pattnaik": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-03",
+      "displayDate": "Mar 3, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 4,
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-04",
+      "displayDate": "Mar 4, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-05",
+      "displayDate": "Mar 5, '26",
+      "count": 75,
+      "senders": {
+        "Anshuman Pattnaik": 27,
+        "Saloni Jiii": 48
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-06",
+      "displayDate": "Mar 6, '26",
+      "count": 13,
+      "senders": {
+        "Saloni Jiii": 9,
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-07",
+      "displayDate": "Mar 7, '26",
+      "count": 3,
+      "senders": {
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-08",
+      "displayDate": "Mar 8, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-09",
+      "displayDate": "Mar 9, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-03-10",
+      "displayDate": "Mar 10, '26",
+      "count": 6,
+      "senders": {
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-11",
+      "displayDate": "Mar 11, '26",
+      "count": 11,
+      "senders": {
+        "Saloni Jiii": 11
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-12",
+      "displayDate": "Mar 12, '26",
+      "count": 26,
+      "senders": {
+        "Saloni Jiii": 12,
+        "Anshuman Pattnaik": 14
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-13",
+      "displayDate": "Mar 13, '26",
+      "count": 8,
+      "senders": {
+        "Saloni Jiii": 6,
+        "Anshuman Pattnaik": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-14",
+      "displayDate": "Mar 14, '26",
+      "count": 4,
+      "senders": {
+        "Saloni Jiii": 2,
+        "Anshuman Pattnaik": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-15",
+      "displayDate": "Mar 15, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-03-16",
+      "displayDate": "Mar 16, '26",
+      "count": 12,
+      "senders": {
+        "Saloni Jiii": 6,
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-17",
+      "displayDate": "Mar 17, '26",
+      "count": 6,
+      "senders": {
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-18",
+      "displayDate": "Mar 18, '26",
+      "count": 46,
+      "senders": {
+        "Anshuman Pattnaik": 24,
+        "Saloni Jiii": 22
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-19",
+      "displayDate": "Mar 19, '26",
+      "count": 8,
+      "senders": {
+        "Saloni Jiii": 3,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-20",
+      "displayDate": "Mar 20, '26",
+      "count": 30,
+      "senders": {
+        "Saloni Jiii": 21,
+        "Anshuman Pattnaik": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-21",
+      "displayDate": "Mar 21, '26",
+      "count": 27,
+      "senders": {
+        "Anshuman Pattnaik": 13,
+        "Saloni Jiii": 14
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-22",
+      "displayDate": "Mar 22, '26",
+      "count": 1,
+      "senders": {
+        "Anshuman Pattnaik": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-23",
+      "displayDate": "Mar 23, '26",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-24",
+      "displayDate": "Mar 24, '26",
+      "count": 6,
+      "senders": {
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-25",
+      "displayDate": "Mar 25, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-03-26",
+      "displayDate": "Mar 26, '26",
+      "count": 10,
+      "senders": {
+        "Saloni Jiii": 6,
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-27",
+      "displayDate": "Mar 27, '26",
+      "count": 14,
+      "senders": {
+        "Saloni Jiii": 6,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-28",
+      "displayDate": "Mar 28, '26",
+      "count": 2,
+      "senders": {
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-29",
+      "displayDate": "Mar 29, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-03-30",
+      "displayDate": "Mar 30, '26",
+      "count": 9,
+      "senders": {
+        "Saloni Jiii": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-03-31",
+      "displayDate": "Mar 31, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-01",
+      "displayDate": "Apr 1, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-04-02",
+      "displayDate": "Apr 2, '26",
+      "count": 10,
+      "senders": {
+        "Saloni Jiii": 6,
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-03",
+      "displayDate": "Apr 3, '26",
+      "count": 17,
+      "senders": {
+        "Saloni Jiii": 12,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-04",
+      "displayDate": "Apr 4, '26",
+      "count": 26,
+      "senders": {
+        "Anshuman Pattnaik": 14,
+        "Saloni Jiii": 12
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-05",
+      "displayDate": "Apr 5, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-04-06",
+      "displayDate": "Apr 6, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-04-07",
+      "displayDate": "Apr 7, '26",
+      "count": 10,
+      "senders": {
+        "Saloni Jiii": 8,
+        "Anshuman Pattnaik": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-08",
+      "displayDate": "Apr 8, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-04-09",
+      "displayDate": "Apr 9, '26",
+      "count": 45,
+      "senders": {
+        "Saloni Jiii": 31,
+        "Anshuman Pattnaik": 14
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-10",
+      "displayDate": "Apr 10, '26",
+      "count": 12,
+      "senders": {
+        "Anshuman Pattnaik": 7,
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-11",
+      "displayDate": "Apr 11, '26",
+      "count": 21,
+      "senders": {
+        "Saloni Jiii": 19,
+        "Anshuman Pattnaik": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-12",
+      "displayDate": "Apr 12, '26",
+      "count": 4,
+      "senders": {
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-13",
+      "displayDate": "Apr 13, '26",
+      "count": 64,
+      "senders": {
+        "Saloni Jiii": 38,
+        "Anshuman Pattnaik": 26
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-14",
+      "displayDate": "Apr 14, '26",
+      "count": 39,
+      "senders": {
+        "Saloni Jiii": 29,
+        "Anshuman Pattnaik": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-15",
+      "displayDate": "Apr 15, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-04-16",
+      "displayDate": "Apr 16, '26",
+      "count": 3,
+      "senders": {
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-17",
+      "displayDate": "Apr 17, '26",
+      "count": 16,
+      "senders": {
+        "Saloni Jiii": 8,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-18",
+      "displayDate": "Apr 18, '26",
+      "count": 24,
+      "senders": {
+        "Saloni Jiii": 14,
+        "Anshuman Pattnaik": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-19",
+      "displayDate": "Apr 19, '26",
+      "count": 2,
+      "senders": {
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-20",
+      "displayDate": "Apr 20, '26",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-21",
+      "displayDate": "Apr 21, '26",
+      "count": 8,
+      "senders": {
+        "Saloni Jiii": 5,
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-22",
+      "displayDate": "Apr 22, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-04-23",
+      "displayDate": "Apr 23, '26",
+      "count": 12,
+      "senders": {
+        "Saloni Jiii": 8,
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-24",
+      "displayDate": "Apr 24, '26",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-25",
+      "displayDate": "Apr 25, '26",
+      "count": 6,
+      "senders": {
+        "Saloni Jiii": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-26",
+      "displayDate": "Apr 26, '26",
+      "count": 6,
+      "senders": {
+        "Anshuman Pattnaik": 6
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-27",
+      "displayDate": "Apr 27, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 1,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-28",
+      "displayDate": "Apr 28, '26",
+      "count": 11,
+      "senders": {
+        "Saloni Jiii": 3,
+        "Anshuman Pattnaik": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-29",
+      "displayDate": "Apr 29, '26",
+      "count": 7,
+      "senders": {
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-04-30",
+      "displayDate": "Apr 30, '26",
+      "count": 8,
+      "senders": {
+        "Anshuman Pattnaik": 4,
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-01",
+      "displayDate": "May 1, '26",
+      "count": 21,
+      "senders": {
+        "Anshuman Pattnaik": 9,
+        "Saloni Jiii": 12
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-02",
+      "displayDate": "May 2, '26",
+      "count": 10,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-03",
+      "displayDate": "May 3, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-05-04",
+      "displayDate": "May 4, '26",
+      "count": 3,
+      "senders": {
+        "Anshuman Pattnaik": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-05",
+      "displayDate": "May 5, '26",
+      "count": 2,
+      "senders": {
+        "Anshuman Pattnaik": 1,
+        "Saloni Jiii": 1
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-06",
+      "displayDate": "May 6, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-05-07",
+      "displayDate": "May 7, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-05-08",
+      "displayDate": "May 8, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-05-09",
+      "displayDate": "May 9, '26",
+      "count": 35,
+      "senders": {
+        "Saloni Jiii": 20,
+        "Anshuman Pattnaik": 15
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-10",
+      "displayDate": "May 10, '26",
+      "count": 5,
+      "senders": {
+        "Saloni Jiii": 3,
+        "Anshuman Pattnaik": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-11",
+      "displayDate": "May 11, '26",
+      "count": 37,
+      "senders": {
+        "Anshuman Pattnaik": 15,
+        "Saloni Jiii": 22
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-12",
+      "displayDate": "May 12, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-05-13",
+      "displayDate": "May 13, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-05-14",
+      "displayDate": "May 14, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-05-15",
+      "displayDate": "May 15, '26",
+      "count": 47,
+      "senders": {
+        "Saloni Jiii": 30,
+        "Anshuman Pattnaik": 17
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-16",
+      "displayDate": "May 16, '26",
+      "count": 12,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-17",
+      "displayDate": "May 17, '26",
+      "count": 9,
+      "senders": {
+        "Anshuman Pattnaik": 7,
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-18",
+      "displayDate": "May 18, '26",
+      "count": 24,
+      "senders": {
+        "Saloni Jiii": 14,
+        "Anshuman Pattnaik": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-19",
+      "displayDate": "May 19, '26",
+      "count": 19,
+      "senders": {
+        "Anshuman Pattnaik": 10,
+        "Saloni Jiii": 9
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-20",
+      "displayDate": "May 20, '26",
+      "count": 9,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 7
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-21",
+      "displayDate": "May 21, '26",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 1,
+        "Saloni Jiii": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-22",
+      "displayDate": "May 22, '26",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-23",
+      "displayDate": "May 23, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    },
+    {
+      "date": "2026-05-24",
+      "displayDate": "May 24, '26",
+      "count": 3,
+      "senders": {
+        "Saloni Jiii": 3
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-25",
+      "displayDate": "May 25, '26",
+      "count": 4,
+      "senders": {
+        "Anshuman Pattnaik": 2,
+        "Saloni Jiii": 2
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-26",
+      "displayDate": "May 26, '26",
+      "count": 5,
+      "senders": {
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-27",
+      "displayDate": "May 27, '26",
+      "count": 11,
+      "senders": {
+        "Saloni Jiii": 7,
+        "Anshuman Pattnaik": 4
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-28",
+      "displayDate": "May 28, '26",
+      "count": 9,
+      "senders": {
+        "Saloni Jiii": 4,
+        "Anshuman Pattnaik": 5
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-29",
+      "displayDate": "May 29, '26",
+      "count": 20,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 10
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-30",
+      "displayDate": "May 30, '26",
+      "count": 36,
+      "senders": {
+        "Anshuman Pattnaik": 16,
+        "Saloni Jiii": 20
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-05-31",
+      "displayDate": "May 31, '26",
+      "count": 55,
+      "senders": {
+        "Anshuman Pattnaik": 20,
+        "Saloni Jiii": 35
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-01",
+      "displayDate": "Jun 1, '26",
+      "count": 106,
+      "senders": {
+        "Saloni Jiii": 56,
+        "Anshuman Pattnaik": 50
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-02",
+      "displayDate": "Jun 2, '26",
+      "count": 114,
+      "senders": {
+        "Saloni Jiii": 72,
+        "Anshuman Pattnaik": 42
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-03",
+      "displayDate": "Jun 3, '26",
+      "count": 107,
+      "senders": {
+        "Anshuman Pattnaik": 44,
+        "Saloni Jiii": 63
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-04",
+      "displayDate": "Jun 4, '26",
+      "count": 137,
+      "senders": {
+        "Anshuman Pattnaik": 59,
+        "Saloni Jiii": 78
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-05",
+      "displayDate": "Jun 5, '26",
+      "count": 27,
+      "senders": {
+        "Anshuman Pattnaik": 11,
+        "Saloni Jiii": 16
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-06",
+      "displayDate": "Jun 6, '26",
+      "count": 81,
+      "senders": {
+        "Saloni Jiii": 46,
+        "Anshuman Pattnaik": 35
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-07",
+      "displayDate": "Jun 7, '26",
+      "count": 95,
+      "senders": {
+        "Anshuman Pattnaik": 47,
+        "Saloni Jiii": 48
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-08",
+      "displayDate": "Jun 8, '26",
+      "count": 80,
+      "senders": {
+        "Anshuman Pattnaik": 36,
+        "Saloni Jiii": 44
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-09",
+      "displayDate": "Jun 9, '26",
+      "count": 119,
+      "senders": {
+        "Anshuman Pattnaik": 48,
+        "Saloni Jiii": 71
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-10",
+      "displayDate": "Jun 10, '26",
+      "count": 49,
+      "senders": {
+        "Anshuman Pattnaik": 26,
+        "Saloni Jiii": 23
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-11",
+      "displayDate": "Jun 11, '26",
+      "count": 125,
+      "senders": {
+        "Anshuman Pattnaik": 46,
+        "Saloni Jiii": 79
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-12",
+      "displayDate": "Jun 12, '26",
+      "count": 69,
+      "senders": {
+        "Anshuman Pattnaik": 23,
+        "Saloni Jiii": 46
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-13",
+      "displayDate": "Jun 13, '26",
+      "count": 78,
+      "senders": {
+        "Anshuman Pattnaik": 38,
+        "Saloni Jiii": 40
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-14",
+      "displayDate": "Jun 14, '26",
+      "count": 71,
+      "senders": {
+        "Anshuman Pattnaik": 37,
+        "Saloni Jiii": 34
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-15",
+      "displayDate": "Jun 15, '26",
+      "count": 35,
+      "senders": {
+        "Anshuman Pattnaik": 15,
+        "Saloni Jiii": 20
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-16",
+      "displayDate": "Jun 16, '26",
+      "count": 73,
+      "senders": {
+        "Anshuman Pattnaik": 41,
+        "Saloni Jiii": 32
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-17",
+      "displayDate": "Jun 17, '26",
+      "count": 77,
+      "senders": {
+        "Saloni Jiii": 47,
+        "Anshuman Pattnaik": 30
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-18",
+      "displayDate": "Jun 18, '26",
+      "count": 35,
+      "senders": {
+        "Anshuman Pattnaik": 20,
+        "Saloni Jiii": 15
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-19",
+      "displayDate": "Jun 19, '26",
+      "count": 82,
+      "senders": {
+        "Anshuman Pattnaik": 35,
+        "Saloni Jiii": 47
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-20",
+      "displayDate": "Jun 20, '26",
+      "count": 60,
+      "senders": {
+        "Anshuman Pattnaik": 39,
+        "Saloni Jiii": 21
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-21",
+      "displayDate": "Jun 21, '26",
+      "count": 62,
+      "senders": {
+        "Anshuman Pattnaik": 32,
+        "Saloni Jiii": 30
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-22",
+      "displayDate": "Jun 22, '26",
+      "count": 157,
+      "senders": {
+        "Saloni Jiii": 81,
+        "Anshuman Pattnaik": 76
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-23",
+      "displayDate": "Jun 23, '26",
+      "count": 272,
+      "senders": {
+        "Anshuman Pattnaik": 149,
+        "Saloni Jiii": 123
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-24",
+      "displayDate": "Jun 24, '26",
+      "count": 234,
+      "senders": {
+        "Anshuman Pattnaik": 126,
+        "Saloni Jiii": 108
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-25",
+      "displayDate": "Jun 25, '26",
+      "count": 90,
+      "senders": {
+        "Anshuman Pattnaik": 63,
+        "Saloni Jiii": 27
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-26",
+      "displayDate": "Jun 26, '26",
+      "count": 77,
+      "senders": {
+        "Saloni Jiii": 40,
+        "Anshuman Pattnaik": 37
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-27",
+      "displayDate": "Jun 27, '26",
+      "count": 130,
+      "senders": {
+        "Anshuman Pattnaik": 56,
+        "Saloni Jiii": 74
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-28",
+      "displayDate": "Jun 28, '26",
+      "count": 321,
+      "senders": {
+        "Saloni Jiii": 121,
+        "Anshuman Pattnaik": 200
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-29",
+      "displayDate": "Jun 29, '26",
+      "count": 323,
+      "senders": {
+        "Anshuman Pattnaik": 155,
+        "Saloni Jiii": 168
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-06-30",
+      "displayDate": "Jun 30, '26",
+      "count": 157,
+      "senders": {
+        "Anshuman Pattnaik": 72,
+        "Saloni Jiii": 85
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-01",
+      "displayDate": "Jul 1, '26",
+      "count": 194,
+      "senders": {
+        "Saloni Jiii": 96,
+        "Anshuman Pattnaik": 98
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-02",
+      "displayDate": "Jul 2, '26",
+      "count": 157,
+      "senders": {
+        "Anshuman Pattnaik": 76,
+        "Saloni Jiii": 81
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-03",
+      "displayDate": "Jul 3, '26",
+      "count": 219,
+      "senders": {
+        "Saloni Jiii": 114,
+        "Anshuman Pattnaik": 105
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-04",
+      "displayDate": "Jul 4, '26",
+      "count": 102,
+      "senders": {
+        "Anshuman Pattnaik": 50,
+        "Saloni Jiii": 52
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-05",
+      "displayDate": "Jul 5, '26",
+      "count": 79,
+      "senders": {
+        "Anshuman Pattnaik": 42,
+        "Saloni Jiii": 37
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-06",
+      "displayDate": "Jul 6, '26",
+      "count": 40,
+      "senders": {
+        "Anshuman Pattnaik": 22,
+        "Saloni Jiii": 18
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-07",
+      "displayDate": "Jul 7, '26",
+      "count": 71,
+      "senders": {
+        "Anshuman Pattnaik": 49,
+        "Saloni Jiii": 22
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-08",
+      "displayDate": "Jul 8, '26",
+      "count": 58,
+      "senders": {
+        "Anshuman Pattnaik": 30,
+        "Saloni Jiii": 28
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-09",
+      "displayDate": "Jul 9, '26",
+      "count": 78,
+      "senders": {
+        "Anshuman Pattnaik": 41,
+        "Saloni Jiii": 37
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-10",
+      "displayDate": "Jul 10, '26",
+      "count": 53,
+      "senders": {
+        "Saloni Jiii": 24,
+        "Anshuman Pattnaik": 29
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-11",
+      "displayDate": "Jul 11, '26",
+      "count": 150,
+      "senders": {
+        "Saloni Jiii": 83,
+        "Anshuman Pattnaik": 67
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-12",
+      "displayDate": "Jul 12, '26",
+      "count": 54,
+      "senders": {
+        "Saloni Jiii": 27,
+        "Anshuman Pattnaik": 27
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-13",
+      "displayDate": "Jul 13, '26",
+      "count": 55,
+      "senders": {
+        "Anshuman Pattnaik": 29,
+        "Saloni Jiii": 26
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-14",
+      "displayDate": "Jul 14, '26",
+      "count": 43,
+      "senders": {
+        "Anshuman Pattnaik": 26,
+        "Saloni Jiii": 17
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-15",
+      "displayDate": "Jul 15, '26",
+      "count": 34,
+      "senders": {
+        "Saloni Jiii": 18,
+        "Anshuman Pattnaik": 16
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-16",
+      "displayDate": "Jul 16, '26",
+      "count": 43,
+      "senders": {
+        "Anshuman Pattnaik": 24,
+        "Saloni Jiii": 19
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-17",
+      "displayDate": "Jul 17, '26",
+      "count": 80,
+      "senders": {
+        "Saloni Jiii": 32,
+        "Anshuman Pattnaik": 48
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-18",
+      "displayDate": "Jul 18, '26",
+      "count": 64,
+      "senders": {
+        "Saloni Jiii": 12,
+        "Anshuman Pattnaik": 52
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-19",
+      "displayDate": "Jul 19, '26",
+      "count": 34,
+      "senders": {
+        "Anshuman Pattnaik": 21,
+        "Saloni Jiii": 13
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-20",
+      "displayDate": "Jul 20, '26",
+      "count": 31,
+      "senders": {
+        "Anshuman Pattnaik": 17,
+        "Saloni Jiii": 14
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-21",
+      "displayDate": "Jul 21, '26",
+      "count": 63,
+      "senders": {
+        "Anshuman Pattnaik": 39,
+        "Saloni Jiii": 24
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-22",
+      "displayDate": "Jul 22, '26",
+      "count": 46,
+      "senders": {
+        "Saloni Jiii": 24,
+        "Anshuman Pattnaik": 22
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-23",
+      "displayDate": "Jul 23, '26",
+      "count": 29,
+      "senders": {
+        "Saloni Jiii": 10,
+        "Anshuman Pattnaik": 19
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-24",
+      "displayDate": "Jul 24, '26",
+      "count": 23,
+      "senders": {
+        "Anshuman Pattnaik": 11,
+        "Saloni Jiii": 12
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-25",
+      "displayDate": "Jul 25, '26",
+      "count": 23,
+      "senders": {
+        "Anshuman Pattnaik": 15,
+        "Saloni Jiii": 8
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-26",
+      "displayDate": "Jul 26, '26",
+      "count": 20,
+      "senders": {
+        "Anshuman Pattnaik": 8,
+        "Saloni Jiii": 12
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-27",
+      "displayDate": "Jul 27, '26",
+      "count": 99,
+      "senders": {
+        "Anshuman Pattnaik": 26,
+        "Saloni Jiii": 73
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-28",
+      "displayDate": "Jul 28, '26",
+      "count": 95,
+      "senders": {
+        "Saloni Jiii": 57,
+        "Anshuman Pattnaik": 38
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-29",
+      "displayDate": "Jul 29, '26",
+      "count": 72,
+      "senders": {
+        "Saloni Jiii": 34,
+        "Anshuman Pattnaik": 38
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-30",
+      "displayDate": "Jul 30, '26",
+      "count": 81,
+      "senders": {
+        "Anshuman Pattnaik": 44,
+        "Saloni Jiii": 37
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-07-31",
+      "displayDate": "Jul 31, '26",
+      "count": 169,
+      "senders": {
+        "Saloni Jiii": 92,
+        "Anshuman Pattnaik": 77
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-08-01",
+      "displayDate": "Aug 1, '26",
+      "count": 160,
+      "senders": {
+        "Anshuman Pattnaik": 74,
+        "Saloni Jiii": 86
+      },
+      "isGapDay": false
+    },
+    {
+      "date": "2026-08-02",
+      "displayDate": "Aug 2, '26",
+      "count": 0,
+      "senders": {},
+      "isGapDay": true
+    }
+  ],
+  "monthlyVolume": [
+    {
+      "month": "2025-08",
+      "monthName": "August 2025",
+      "displayMonth": "Aug '25",
+      "count": 283,
+      "senders": {
+        "Saloni Jiii": 170,
+        "Anshuman Pattnaik": 113
+      }
+    },
+    {
+      "month": "2025-09",
+      "monthName": "September 2025",
+      "displayMonth": "Sep '25",
+      "count": 582,
+      "senders": {
+        "Anshuman Pattnaik": 241,
+        "Saloni Jiii": 341
+      }
+    },
+    {
+      "month": "2025-10",
+      "monthName": "October 2025",
+      "displayMonth": "Oct '25",
+      "count": 432,
+      "senders": {
+        "Saloni Jiii": 250,
+        "Anshuman Pattnaik": 182
+      }
+    },
+    {
+      "month": "2025-11",
+      "monthName": "November 2025",
+      "displayMonth": "Nov '25",
+      "count": 362,
+      "senders": {
+        "Saloni Jiii": 208,
+        "Anshuman Pattnaik": 154
+      }
+    },
+    {
+      "month": "2025-12",
+      "monthName": "December 2025",
+      "displayMonth": "Dec '25",
+      "count": 322,
+      "senders": {
+        "Saloni Jiii": 194,
+        "Anshuman Pattnaik": 128
+      }
+    },
+    {
+      "month": "2026-01",
+      "monthName": "January 2026",
+      "displayMonth": "Jan '26",
+      "count": 133,
+      "senders": {
+        "Saloni Jiii": 85,
+        "Anshuman Pattnaik": 48
+      }
+    },
+    {
+      "month": "2026-02",
+      "monthName": "February 2026",
+      "displayMonth": "Feb '26",
+      "count": 549,
+      "senders": {
+        "Saloni Jiii": 371,
+        "Anshuman Pattnaik": 178
+      }
+    },
+    {
+      "month": "2026-03",
+      "monthName": "March 2026",
+      "displayMonth": "Mar '26",
+      "count": 373,
+      "senders": {
+        "Saloni Jiii": 219,
+        "Anshuman Pattnaik": 154
+      }
+    },
+    {
+      "month": "2026-04",
+      "monthName": "April 2026",
+      "displayMonth": "Apr '26",
+      "count": 369,
+      "senders": {
+        "Saloni Jiii": 235,
+        "Anshuman Pattnaik": 134
+      }
+    },
+    {
+      "month": "2026-05",
+      "monthName": "May 2026",
+      "displayMonth": "May '26",
+      "count": 386,
+      "senders": {
+        "Anshuman Pattnaik": 160,
+        "Saloni Jiii": 226
+      }
+    },
+    {
+      "month": "2026-06",
+      "monthName": "June 2026",
+      "displayMonth": "Jun '26",
+      "count": 3443,
+      "senders": {
+        "Saloni Jiii": 1755,
+        "Anshuman Pattnaik": 1688
+      }
+    },
+    {
+      "month": "2026-07",
+      "monthName": "July 2026",
+      "displayMonth": "Jul '26",
+      "count": 2359,
+      "senders": {
+        "Saloni Jiii": 1153,
+        "Anshuman Pattnaik": 1206
+      }
+    },
+    {
+      "month": "2026-08",
+      "monthName": "August 2026",
+      "displayMonth": "Aug '26",
+      "count": 160,
+      "senders": {
+        "Anshuman Pattnaik": 74,
+        "Saloni Jiii": 86
+      }
+    }
+  ],
+  "gapPeriods": [
+    {
+      "startDate": "2025-08-14",
+      "endDate": "2025-08-24",
+      "daysCount": 11
+    },
+    {
+      "startDate": "2025-09-17",
+      "endDate": "2025-09-27",
+      "daysCount": 11
+    },
+    {
+      "startDate": "2026-01-08",
+      "endDate": "2026-01-12",
+      "daysCount": 5
+    },
+    {
+      "startDate": "2026-05-06",
+      "endDate": "2026-05-08",
+      "daysCount": 3
+    },
+    {
+      "startDate": "2026-05-12",
+      "endDate": "2026-05-14",
+      "daysCount": 3
+    },
+    {
+      "startDate": "2025-10-10",
+      "endDate": "2025-10-11",
+      "daysCount": 2
+    },
+    {
+      "startDate": "2026-01-05",
+      "endDate": "2026-01-06",
+      "daysCount": 2
+    },
+    {
+      "startDate": "2026-04-05",
+      "endDate": "2026-04-06",
+      "daysCount": 2
+    },
+    {
+      "startDate": "2025-10-13",
+      "endDate": "2025-10-13",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2025-10-18",
+      "endDate": "2025-10-18",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2025-11-11",
+      "endDate": "2025-11-11",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2025-11-17",
+      "endDate": "2025-11-17",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2025-12-07",
+      "endDate": "2025-12-07",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2025-12-22",
+      "endDate": "2025-12-22",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2025-12-25",
+      "endDate": "2025-12-25",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2025-12-27",
+      "endDate": "2025-12-27",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-01-03",
+      "endDate": "2026-01-03",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-01-14",
+      "endDate": "2026-01-14",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-01-17",
+      "endDate": "2026-01-17",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-01-22",
+      "endDate": "2026-01-22",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-03-09",
+      "endDate": "2026-03-09",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-03-15",
+      "endDate": "2026-03-15",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-03-25",
+      "endDate": "2026-03-25",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-03-29",
+      "endDate": "2026-03-29",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-04-01",
+      "endDate": "2026-04-01",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-04-08",
+      "endDate": "2026-04-08",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-04-15",
+      "endDate": "2026-04-15",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-04-22",
+      "endDate": "2026-04-22",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-05-03",
+      "endDate": "2026-05-03",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-05-23",
+      "endDate": "2026-05-23",
+      "daysCount": 1
+    },
+    {
+      "startDate": "2026-08-02",
+      "endDate": "2026-08-02",
+      "daysCount": 1
+    }
+  ],
+  "dateRange": {
+    "start": "2025-08-07",
+    "end": "2026-08-02"
+  }
+}
